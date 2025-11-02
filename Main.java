@@ -4,7 +4,7 @@ import java.util.*;
 public class Main {
     String url = "jdbc:mysql://localhost:3306/music_streaming?useSSL=false&allowPublicKeyRetrieval=true";
     String user = "root";
-    String pass = "aygarp";
+    String pass = "pass";
     static Scanner sc=new Scanner(System.in);
     static Connection conn = null;
     static int loggedInUserId = -1;
